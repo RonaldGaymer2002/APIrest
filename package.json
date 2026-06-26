@@ -1,0 +1,13 @@
+{
+  "name": "practica-02-usdt",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ethers": "^6.17.0",
+    "express": "^5.2.1"
+  }
+}
